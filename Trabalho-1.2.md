@@ -80,3 +80,14 @@ a transição entre frames de 0,03 segundos.
 então foi gerado um arquivo de 5 segundos que pode ser conferido na imagem abaixo.
 
 [![](http://i.imgur.com/IeW9GrI.png)](https://youtu.be/1q2f6gtvxuk)
+
+### Conclusão
+
+> Com este projeto foi possível aprender a manipular a ferramenta POV-Ray e compreender como é realizada
+a movimentação dos objetos e câmera em animações de computação gráfica.
+> Também foi possível compreender como a renderização de imagens gera os frames destas animações.
+
+### Referências
+> - Ferramenta POV-Ray: [POV-Ray](http://www.povray.org/)
+> - Ferramenta MovieMaker: [Movie Maker](https://support.microsoft.com/pt-br/help/14220/windows-movie-maker-download)
+> - Animações com POV-Ray: [F-LohMueller](http://www.f-lohmueller.de/pov_tut/animate/pov_anie.htm)

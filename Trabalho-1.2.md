@@ -79,7 +79,7 @@ a transição entre frames de 0,03 segundos.
 > Como a temática do vídeo é um gato aterrorizante, foi incluído no projeto a sonorização do filme Psicose e
 então foi gerado um arquivo de 5 segundos que pode ser conferido na imagem abaixo.
 
-[![](http://i.imgur.com/IeW9GrI.png)](https://youtu.be/1q2f6gtvxuk)
+[![](http://i.imgur.com/IeW9GrI.png =188x156)](https://youtu.be/1q2f6gtvxuk)
 
 ### Conclusão
 

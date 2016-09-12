@@ -6,3 +6,25 @@
 > 
 > A fim de ter uma análise de causa social mais aprofundada, iremos aplicar estas avaliações em casos outdoors para 4 diferentes países. A origem dos dados para serem avaliados foram dispostos [aqui](https://drive.google.com/drive/folders/0BwtI7QtKyhnCNEtNZnN3TDdJWGc).
 
+### Análise dos Resultados
+
+> Todos os resultados foram obtidos a partir do script automatizado em Python (em anexo) que gera os dados
+necessários para a análise:
+
+> **1. Dados gerados a partir da execução do srpit**
+
+> Legenda das tabelas:
+
+> - PG - Porcentagem de grupos (não de pessoas em grupos, mas grupos como um todo);
+> - PPS- Porcentagem de pessoas sozinhas;
+> - VG - Velocidade média dos grupos;
+> - VPS - Velocidade média das pessoas sozinhas;
+> - DMD - Distância média de pessoas desconhecidas.
+
+> País    | PG  | PPS | VG       | VPS      | DMD
+> ----    | --- | --- | ---      | ----     | ----
+> Japão   | 5%  | 95% | 0.78 m/s | 1.02 m/s | 7.31 metros
+> Espanha | 75% | 25% | 1.1 m/s  | 1.7 m/s  | 4.64 metros
+> Turquia | 36% | 64% | 1.36 m/s | 1.59 m/s | 6.5 metros
+> Austria | 66% | 34% | 0.52 m/s | 0.7 m/s  | 5.37 metros
+

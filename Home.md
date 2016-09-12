@@ -8,7 +8,7 @@
 > 
 > A fim de ter uma análise de causa social mais aprofundada, iremos aplicar estas avaliações em casos outdoors para 4 diferentes países. A origem dos dados para serem avaliados foram dispostos [aqui](https://drive.google.com/drive/folders/0BwtI7QtKyhnCNEtNZnN3TDdJWGc).
 
-[Continue lendo...](https://github.com/raffathamires/cg1/wiki/Trabalho-1.1)
+[Continue lendo...](https://github.com/raffathamires/cg1/wiki/Trabalho-1.1---An%C3%A1lise-de-dados)
 
 **Trabalho 1.2 - Rendering/Animação**
 > O trabalho proposto consiste em fazer um rendering/animação utilizando a ferramenta POV-Ray.

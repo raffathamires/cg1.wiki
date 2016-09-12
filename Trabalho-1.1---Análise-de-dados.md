@@ -20,6 +20,8 @@ necessários para a análise:
 > - VG - Velocidade média dos grupos;
 > - VPS - Velocidade média das pessoas sozinhas;
 > - DMD - Distância média de pessoas desconhecidas.
+>
+> _Tabela I. Análise em situações outdoor_
 
 > País    | PG  | PPS | VG       | VPS      | DMD
 > ----    | --- | --- | ---      | ----     | ----
@@ -27,4 +29,9 @@ necessários para a análise:
 > Espanha | 75% | 25% | 1.1 m/s  | 1.7 m/s  | 4.64 metros
 > Turquia | 36% | 64% | 1.36 m/s | 1.59 m/s | 6.5 metros
 > Austria | 66% | 34% | 0.52 m/s | 0.7 m/s  | 5.37 metros
+>
+> **2. Análise e comparação dos resultados**
 
+>Como podemos ver no gráfico a seguir, a porcentagem de grupos em relação à pessoas sozinhas é superior nos
+países Espanha e Áustria mas não no Japão e na Turquia. Indicando que o comportamento cultural encontrado no
+Japão e na Turquia segue mais a individualidade do que a formação de grupos.

@@ -62,4 +62,6 @@ bastante interessantes sobre o comportamento de pessoas em grupos, algo que diar
 > - Espanha: [https://youtu.be/aztoYSHHvZc](https://youtu.be/aztoYSHHvZc)
 > - Áustria: [https://youtu.be/XEEc-bmi7cM](https://youtu.be/XEEc-bmi7cM)
 
+### [Relatório PDF](https://github.com/raffathamires/cg1/blob/master/T1.1%20-%20An%C3%A1lise%20de%20Dados.pdf)
+### [Código Completo](https://github.com/raffathamires/cg1/blob/master/T1%20-%20Analise.py)
 

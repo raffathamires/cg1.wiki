@@ -17,7 +17,7 @@
 > 
 > O objeto principal do cenário é o gato e ele acompanha a rotação de 360° da câmera. O objeto secundário da cena é a esfera que gira em torno do gato, mas em sentido contrário da câmera.
 
-[Continue lendo...](https://github.com/raffathamires/cg1/wiki/Trabalho-1.2)
+[Continue lendo...](https://github.com/raffathamires/cg1/wiki/Trabalho-1.2---Rendering-Anima%C3%A7%C3%A3o)
 
 -----------------------------------------------------------------------------
 

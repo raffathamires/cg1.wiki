@@ -32,6 +32,34 @@ necessários para a análise:
 >
 > **2. Análise e comparação dos resultados**
 
->Como podemos ver no gráfico a seguir, a porcentagem de grupos em relação à pessoas sozinhas é superior nos
-países Espanha e Áustria mas não no Japão e na Turquia. Indicando que o comportamento cultural encontrado no
-Japão e na Turquia segue mais a individualidade do que a formação de grupos.
+>Como podemos ver no gráfico a seguir, a porcentagem de grupos em relação à pessoas sozinhas é superior nos países Espanha e Áustria mas não no Japão e na Turquia. Indicando que o comportamento cultural encontrado no Japão e na Turquia segue mais a individualidade do que a formação de grupos.
+
+> ![](http://i.imgur.com/7UHIqql.jpg?1)
+
+> _Figura 1. Porcentagem de grupos/pessoas sozinhas em ambientes outdoor_
+
+> Agora temos a análise da velocidade média de pessoas que estão em grupos ou sozinhas. Podemos observar que pessoas em grupo tendem a caminhar mais lentamente. Acreditamos que isso se deve ao fato de haver uma regulação de velocidade das pessoas do grupo, a fim de manter uma conversação ou não deixar ninguém para trás.
+
+> ![](http://i.imgur.com/Q0YzYXQ.jpg?1)
+
+> _Figura 2. Velocidade média de grupos/pessoas sozinhas em ambientes outdoor_
+
+> Para a análise da distância média de pessoas desconhecidas podemos fazer a comparação com a porcentagem de pessoas em grupos e pessoas sozinhas, onde assumimos que nos países do Japão e Turquia as pessoas culturalmente estarão andando sozinhas. Pois aqui o resultado se repete tratando-se de distância entre desconhecidos onde são as duas que mais mantém distância entre si.
+
+> ![](http://i.imgur.com/66SqtKP.jpg?1)
+
+> _Figura 3. Distância média entre pessoas desconhecidas_
+
+### Conclusão
+
+> Podemos dizer que realizando as análises o grupo foi capaz de agregar e exercitar conhecimentos observatórios
+bastante interessantes sobre o comportamento de pessoas em grupos, algo que diariamente passaria despercebido.
+
+### Visualização de trajetórias
+
+> - Turquia: [https://youtu.be/sEpBOQuDe0k](https://youtu.be/sEpBOQuDe0k)
+> - Japão: [https://youtu.be/QQLLhcFnydk](https://youtu.be/QQLLhcFnydk)
+> - Espanha: [https://youtu.be/aztoYSHHvZc](https://youtu.be/aztoYSHHvZc)
+> - Áustria: [https://youtu.be/XEEc-bmi7cM](https://youtu.be/XEEc-bmi7cM)
+
+

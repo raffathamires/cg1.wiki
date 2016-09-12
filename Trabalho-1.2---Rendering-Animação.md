@@ -1,4 +1,3 @@
-# Trabalho 1.2 - Rendering/Animação
 ### Descrição
 > O trabalho proposto consiste em fazer um rendering/animação utilizando a ferramenta POV-Ray.
 > 

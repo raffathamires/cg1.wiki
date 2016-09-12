@@ -11,7 +11,7 @@
 > Todos os resultados foram obtidos a partir do script automatizado em Python (em anexo) que gera os dados
 necessários para a análise:
 
-> **1. Dados gerados a partir da execução do srpit**
+> **1. Dados gerados a partir da execução do script**
 
 > Legenda das tabelas:
 

@@ -1,4 +1,13 @@
 ![](http://i64.tinypic.com/263yh3n.jpg)
+-----------------------------------------------------------------------------
+
+**Trabalho 2 - Game 3D**
+> Ideia para o projeto:
+- _**Snakreepy Cat**_
+
+![](http://icons.iconarchive.com/icons/paomedia/small-n-flat/72/cat-icon.png)
+
+> Continuando com a ideia do projeto 1.2 (Rendering/Animação) desenvolvido na disciplina de Computação Gráfica I, o nosso segundo projeto será uma adaptação do popular jogo Snake com uma criatura réptil-felina.
 
 -----------------------------------------------------------------------------
 

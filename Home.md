@@ -14,7 +14,7 @@
 > - Cada teapot derrubado é pontuado 100 pontos.
 > - A cada 500 pontos acumulados, o jogador sobe um level e também aumenta o nível de dificuldade da partida.
 
-[Continue lendo...](https://github.com/raffathamires/cg1/wiki/Trabalho-1.1---An%C3%A1lise-de-dados)
+[Continue lendo...](https://github.com/raffathamires/cg1/wiki/Trabalho-2-Game-3D)
 -----------------------------------------------------------------------------
 
 **Trabalho 1.1 - Análise de dados**

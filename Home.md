@@ -2,13 +2,19 @@
 -----------------------------------------------------------------------------
 
 **Trabalho 2 - Game 3D**
-> Ideia para o projeto:
-- _**Snakreepy Cat**_
+> O trabalho proposto consiste em fazer um jogo 3D utilizando a biblioteca OpenGL/GLUT e os conceitos adquiridos ao longo do semestre.
 
-![](http://icons.iconarchive.com/icons/paomedia/small-n-flat/72/cat-icon.png)
+> Para desenvolvimento do jogo, foi dada continuidade na temática utilizada no projeto de rendering da disciplina de Computação Gráfica I.
 
-> Continuando com a ideia do projeto 1.2 (Rendering/Animação) desenvolvido na disciplina de Computação Gráfica I, o nosso segundo projeto será uma adaptação do popular jogo Snake com uma criatura _réptil-felina_.
+> O cenário é composto por três objetos: um gato, uma mesa de escritório e um teapot.
 
+> Regras do jogo:
+> - Objetivo: empurrar o teapot para fora dos limites da mesa;
+> - O jogador perde a partida se o gato ultrapassar os limites da mesa.
+> - Cada teapot derrubado é pontuado 100 pontos.
+> - A cada 500 pontos acumulados, o jogador sobe um level e também aumenta o nível de dificuldade da partida.
+
+[Continue lendo...](https://github.com/raffathamires/cg1/wiki/Trabalho-1.1---An%C3%A1lise-de-dados)
 -----------------------------------------------------------------------------
 
 **Trabalho 1.1 - Análise de dados**

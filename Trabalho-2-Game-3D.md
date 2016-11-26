@@ -1,5 +1,5 @@
 ### Descrição
-> O trabalho proposto consiste em fazer um jogo 3D utilizando a biblioteca OpenGL/GLUT e utilizamos a ideia desenvolvida no projeto de rendering da disciplina de Computação Gráfica I.
+> O trabalho proposto consiste em fazer um jogo 3D utilizando a biblioteca OpenGL/GLUT e foi dada a continuidade com a temática desenvolvida no projeto de rendering da disciplina de Computação Gráfica I.
 
 > O cenário consiste em três objetos distintos: um gato, uma mesa de escritório e um teapot e o objetivo do jogo é empurrar o teapot para fora dos limites da mesa e pontuar 100 pontos para cada teapot derrubado. O jogador perde a partida se o gato ultrapassar os limites da mesa.
 > A cada 500 pontos acumulados, o jogador sobe um level e também aumenta o nível de dificuldade da partida.

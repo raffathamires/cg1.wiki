@@ -2,7 +2,7 @@
 > O trabalho proposto consiste em fazer um jogo 3D utilizando a biblioteca OpenGL/GLUT e os conceitos adquiridos ao longo do semestre.
 
 > Para desenvolvimento do jogo, foi dada continuidade na temática utilizada no projeto de rendering 
-[projeto de rendering](https://github.com/raffathamires/cg1/wiki/Trabalho-1.2---Rendering-Anima%C3%A7%C3%A3o)da disciplina de Computação Gráfica I.
+[projeto de rendering](https://github.com/raffathamires/cg1/wiki/Trabalho-1.2---Rendering-Anima%C3%A7%C3%A3o) da disciplina de Computação Gráfica I.
 
 > O cenário é composto por três objetos: um gato, uma mesa de escritório e um teapot.
 

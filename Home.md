@@ -8,12 +8,12 @@
 [projeto de rendering](https://github.com/raffathamires/cg1/wiki/Trabalho-1.2---Rendering-Anima%C3%A7%C3%A3o) da disciplina de Computação Gráfica I.
 
 > Regras do jogo:
-> Objetivo: empurrar o teapot para fora dos limites da mesa;
-> O jogador perde a partida se o gato ultrapassar os limites da mesa ou tocar em uma esfera;
-> Cada teapot derrubado é pontuado 100 pontos;
-> A cada 500 pontos acumulados, o jogador sobe um level e também aumenta o nível de dificuldade da partida (velocidade do gato e obstáculos na mesa);
-> Controle do gato é feito pelas teclas direcionais (UP, DOWN, LEFT, RIGHT);
-> Controle da câmera é feito pelas teclas numéricas (1, 2, 3, 4, 5, 6).
+> - Objetivo: empurrar o teapot para fora dos limites da mesa;
+> - O jogador perde a partida se o gato ultrapassar os limites da mesa ou tocar em uma esfera;
+> - Cada teapot derrubado é pontuado 100 pontos;
+> - A cada 500 pontos acumulados, o jogador sobe um level e também aumenta o nível de dificuldade da partida (velocidade do gato e obstáculos na mesa);
+> - Controle do gato é feito pelas teclas direcionais (UP, DOWN, LEFT, RIGHT);
+> - Controle da câmera é feito pelas teclas numéricas (1, 2, 3, 4, 5, 6).
 
 [Continue lendo...](https://github.com/raffathamires/cg1/wiki/Trabalho-2-Game-3D)
 

@@ -4,14 +4,13 @@
 > Para desenvolvimento do jogo, foi dada continuidade na temática utilizada no projeto de rendering 
 [projeto de rendering](https://github.com/raffathamires/cg1/wiki/Trabalho-1.2---Rendering-Anima%C3%A7%C3%A3o) da disciplina de Computação Gráfica I.
 
-> O cenário é composto por três objetos: um gato, uma mesa de escritório e um teapot.
-
 > Regras do jogo:
 > - Objetivo: empurrar o teapot para fora dos limites da mesa;
 > - O jogador perde a partida se o gato ultrapassar os limites da mesa.
 > - Cada teapot derrubado é pontuado 100 pontos.
-> - A cada 500 pontos acumulados, o jogador sobe um level e também aumenta o nível de dificuldade da partida.
-
+> - A cada 500 pontos acumulados, o jogador sobe um level e também aumenta o nível de dificuldade da partida;
+> - Controle do gato pelas teclas direcionais (UP, DOWN, LEFT, RIGHT);
+> - Controle da câmera: teclas numéricas (1, 2, 3, 4).
 
 ### Análise dos Resultados
 

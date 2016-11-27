@@ -10,7 +10,9 @@
 > - Cada teapot derrubado é pontuado 100 pontos;
 > - A cada 500 pontos acumulados, o jogador sobe um level e também aumenta o nível de dificuldade da partida (velocidade do gato e obstáculos na mesa);
 > - Controle do gato é feito pelas teclas direcionais (UP, DOWN, LEFT, RIGHT);
-> - Controle da câmera é feito pelas teclas numéricas (1, 2, 3, 4, 5, 6).
+> - Controle da câmera é feito pelas teclas numéricas (1, 2, 3, 4, 5, 6);
+> - Tecla 'esc' para sair do jogo;
+> - Tecla 'enter' inicia o jogo e retorna a posição original de câmera. 
 
 ### Análise do Código
 
@@ -47,22 +49,89 @@
 }</pre>
 >  
 > **Modelagem Teapot** - o objeto Teapot foi modelado através do método nativo da API do OpenGL chamado _glutSolidTeapot_.
-> <pre>object {
- Cat
- scale 18.3
- rotate <0,-360*(clock+0.10),0>
- }</pre>
+> <pre>// Variaveis do teapot
+> GLint teapotX = 0;
+> GLint teapotZ = 0;
 > 
-> **Rotação da esfera** - foi incluído no _eixo y_ do atributo rotate o comando _360*clock_, no qual configura
-que a esfera irá realizar uma rotação no sentido horário em torno do objeto central gato.
-> <pre>sphere { <0,0,0>, 9
-  texture { pigment{ rgb<1,0,0>}
-  finish { diffuse 0.9
-  phong 1}
-  }
-     translate<31.3, 0, 0>
-     rotate <0,360*clock*2,0>
- }</pre>
+> //Desenha um teapot
+> void drawTeapot()
+> {
+>   glPushMatrix();
+>   rotaciona();
+>   glTranslatef(teapotX,-10.0,teapotZ);
+>   glColor3f(1, 1, 0);
+>   glScalef(0.5f,0.5f,0.5f);
+>   glutSolidTeapot(5);
+>   glPopMatrix();
+> }</pre>
+>
+> **Modelagem da mesa** - a modelagem da mesa foi feita utilizando o mesmo método de instanciamento de primitivas utilizado no gato, só que as primitivas principais são um cubo e 4 cilindros.
+> <pre>void drawTable()
+> {
+>   //Desenha a tabua da mesa
+>   glPushMatrix();
+>   rotaciona();
+>   glColor3f(0.5f, 0.35f, 0.05f);
+>   glTranslatef(75, -16.0, 75.0);
+>   glScalef(100,2.0,100);
+>   glutSolidCube(1);
+>   glPopMatrix();
+>   //Desenha as pernas da mesa
+>   //Perna 1
+>   glPushMatrix();
+>   rotaciona();
+>   glColor3f(0.5f, 0.35f, 0.05f);
+>   glTranslatef(30,-87,30);
+>   glScalef(1.0,1.0,1.0);
+>   glRotatef(-90,1.0,0,0);
+>   glutSolidCylinder(5,70,20,10);
+>   glPopMatrix();
+>   //Perna 2
+>   //Perna 3
+>   //Perna 4
+> }</pre>
+> 
+> **Modelagem da esfera** - o objeto Teapot foi modelado através do método nativo da API do OpenGL chamado _glutSolidSphere_.
+> <pre>// Variaveis da esfera
+> GLint   esferaX = -1000;
+> GLint   esferaZ = -1000;
+> 
+> //Desenha uma esfera
+> void drawSphere()
+> {
+>   glPushMatrix();
+>   rotaciona();
+>   glTranslatef(esferaX,-11.0,esferaZ);
+>   glColor3f(0.5, 0.1, 0.1);
+>   glScalef(0.5,0.5,0.5);
+>   glutSolidSphere(7,12,12);
+>   glPopMatrix();
+> }</pre>
+> 
+> **Movimentação de câmera** - a visão do jogo pode ser alterada a qualquer momento utilizando as setas numérias de 1 a 6, e esta funcionalidade está implementada no método _keyboard_ com deslocamento +-10. As teclas estão definidas da seguinte forma:
+> - Tecla '1': para baixo (em relação ao eixo y);
+> - Tecla '2': para cima (em relação ao eixo y);
+> - Tecla '3': direita (em relação ao eixo x);
+> - Tecla '4': esquerda (em relação ao eixo x);
+> - Tecla '5': menos zoom;
+> - Tecla '6': mais zoom;
+> - Tecla 'esc': sai do jogo;
+> - Tecla 'enter': retorna a posição original de câmera.
+> <pre>// Variaveis da esfera
+> GLint   esferaX = -1000;
+> GLint   esferaZ = -1000;
+> 
+> //Desenha uma esfera
+> void drawSphere()
+> {
+>   glPushMatrix();
+>   rotaciona();
+>   glTranslatef(esferaX,-11.0,esferaZ);
+>   glColor3f(0.5, 0.1, 0.1);
+>   glScalef(0.5,0.5,0.5);
+>   glutSolidSphere(7,12,12);
+>   glPopMatrix();
+> }</pre>
 > 
 > **União dos objetos Gato e Esfera** - foi utilizado o comando _union_ para unificar a translação dos
 dois objetos, assim fazendo o gato ser o objeto central e a esfera rotar em torno dele, mas sem fazer com que os dois objetos se colidam.

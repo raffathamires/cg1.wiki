@@ -133,51 +133,6 @@
 >   glPopMatrix();
 > }</pre>
 > 
-> **União dos objetos Gato e Esfera** - foi utilizado o comando _union_ para unificar a translação dos
-dois objetos, assim fazendo o gato ser o objeto central e a esfera rotar em torno dele, mas sem fazer com que os dois objetos se colidam.
-> <pre>union{
- object {
-  Cat
-   scale 18.3
-   rotate <0,-360*(clock+0.10),0>
- }
- sphere { <0,0,0>, 9
-   texture { pigment{ rgb<1,0,0> }
-   finish { diffuse 0.9 phong 1 } }
- translate<31.3, 0, 0>
- rotate <0,360*clock*2,0>
- }
- translate<-20,0,0>
- }</pre>
-> 
-> **Geração dos frames** - através do arquivo .ini, a ferramenta gera o frame inicial (1) e incrementa o parâmetro
-do clock setado na variável rotate até o último frame setado no _"Final Frame"_(150).
-> <pre>Antialias=On
-Antialias_Threshold=0.3
-Antialias_Depth=3
-Input_File_Name=desk.pov
-Initial_Frame=1
-Final_Frame=150
-Initial_Clock=0
-Final_Clock=1
-Cyclic_Animation=on
-Pause_when_Done=off</pre>
->
-
-### Geração do Vídeo
-
-> Após a renderização dos 150 frames, foi utilizada a ferramenta Movie Maker para a criação do vídeo e definido
-a transição entre frames de 0,03 segundos.
-> Como a temática do vídeo é um gato aterrorizante, foi incluído no projeto a sonorização do filme Psicose e
-então foi gerado um **vídeo** de 5 segundos que pode ser conferido clicando na imagem abaixo.
-
-[![](http://i.imgur.com/IeW9GrI.png =188x156)](https://youtu.be/1q2f6gtvxuk)
-
-### Conclusão
-
-> Com este projeto foi possível aprender a manipular a ferramenta POV-Ray e compreender como é realizada
-a movimentação dos objetos e câmera em animações de computação gráfica.
-> Também foi possível compreender como a renderização de imagens gera os frames destas animações.
 
 ### Referências
 > - Biblioteca OpenGL/GLUT: [OpenGL](https://www.opengl.org/resources/libraries/glut/)
@@ -186,5 +141,5 @@ a movimentação dos objetos e câmera em animações de computação gráfica.
 > - Resolução de dúvidas: [Fórum OpenGL](https://www.opengl.org/discussion_boards/forum.php)
 > - OpenGL - Uma abordagem prática e objetiva; COHEN, Marcelo; MANSSOUR, Isabel Harb; Novatec Editora
 
-### [Relatório PDF](https://github.com/raffathamires/cg1/blob/master/T1.2%20-%20Rendering.pdf)
-### [Código Completo](https://github.com/raffathamires/cg1/blob/master/T1.2%20-%20Rendering.zip)
+### [Relatório PDF]()
+### [Código Completo]()

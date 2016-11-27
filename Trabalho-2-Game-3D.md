@@ -111,9 +111,11 @@ a movimentação dos objetos e câmera em animações de computação gráfica.
 > Também foi possível compreender como a renderização de imagens gera os frames destas animações.
 
 ### Referências
-> - Ferramenta POV-Ray: [POV-Ray](http://www.povray.org/)
-> - Ferramenta MovieMaker: [Movie Maker](https://support.microsoft.com/pt-br/help/14220/windows-movie-maker-download)
-> - Animações com POV-Ray: [F-LohMueller](http://www.f-lohmueller.de/pov_tut/animate/pov_anie.htm)
+> - Biblioteca OpenGL/GLUT: [OpenGL](https://www.opengl.org/resources/libraries/glut/)
+> - Biblioteca MinGW: [MinGW](https://sourceforge.net/projects/mingw/files/)
+> - Gravação GamePlay com ferramenta Fraps: [Fraps](http://www.fraps.com/download.phpm)
+> - Resolução de dúvidas: [Fórum OpenGL](https://www.opengl.org/discussion_boards/forum.php)
+> - OpenGL - Uma abordagem prática e objetiva; COHEN, Marcelo; MANSSOUR, Isabel Harb; Novatec Editora
 
 ### [Relatório PDF](https://github.com/raffathamires/cg1/blob/master/T1.2%20-%20Rendering.pdf)
 ### [Código Completo](https://github.com/raffathamires/cg1/blob/master/T1.2%20-%20Rendering.zip)

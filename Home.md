@@ -16,6 +16,8 @@
 > - Controle da câmera é feito pelas teclas numéricas (1, 2, 3, 4, 5, 6);
 > - Tecla 'esc' para sair do jogo;
 > - Tecla 'enter' inicia o jogo e retorna a posição original de câmera. 
+>
+> **_Clique na imagem para assistir a um gamePlay do jogo_**
 
 [![](http://i.imgur.com/KaZXsIo.png?1)](https://youtu.be/WVsc1XDxJos)
 

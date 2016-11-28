@@ -44,8 +44,8 @@
 >   //Iris dos Olhos
 >   // cor, translacao, escala, rotacao e esferas das iris  do gato [...]
 >   //Pop
-    glPopMatrix();
-}</pre>
+>   glPopMatrix();
+> }</pre>
 >  
 > **Modelagem Teapot** - o objeto Teapot foi modelado através do método nativo da API do OpenGL chamado _glutSolidTeapot_.
 > <pre>// Variaveis do teapot

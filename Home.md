@@ -13,7 +13,9 @@
 > - Cada teapot derrubado é pontuado 100 pontos;
 > - A cada 500 pontos acumulados, o jogador sobe um level e também aumenta o nível de dificuldade da partida (velocidade do gato e obstáculos na mesa);
 > - Controle do gato é feito pelas teclas direcionais (UP, DOWN, LEFT, RIGHT);
-> - Controle da câmera é feito pelas teclas numéricas (1, 2, 3, 4, 5, 6).
+> - Controle da câmera é feito pelas teclas numéricas (1, 2, 3, 4, 5, 6);
+> - Tecla 'esc' para sair do jogo;
+> - Tecla 'enter' inicia o jogo e retorna a posição original de câmera. 
 
 [![](http://i.imgur.com/KaZXsIo.png?1)](https://youtu.be/WVsc1XDxJos)
 

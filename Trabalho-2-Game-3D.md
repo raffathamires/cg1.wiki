@@ -226,7 +226,8 @@
 >       break;
 >   }
 >   //Testa colisão entre gato e teapot, se houver então empurra teapot
->   if((catX >= teapotX - 6) && (catX <= teapotX + 6) && (catZ >= teapotZ - 6) && (catZ <= teapotZ + 6))
+>   if((catX >= teapotX - 6) && (catX <= teapotX + 6) &&
+>   (catZ >= teapotZ - 6) && (catZ <= teapotZ + 6))
 >   {
 >       pushTeapot();
 >   }

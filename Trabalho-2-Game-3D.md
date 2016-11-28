@@ -272,8 +272,8 @@
 > - Resolução de dúvidas: [Fórum OpenGL](https://www.opengl.org/discussion_boards/forum.php)
 > - OpenGL - Uma abordagem prática e objetiva; COHEN, Marcelo; MANSSOUR, Isabel Harb; Novatec Editora
 
-### [Relatório PDF]()
-### [Código Completo]()
+### [Relatório PDF](https://github.com/raffathamires/cg1/blob/master/T2%20-%20Game%203D.pdf)
+### [Código Completo](https://github.com/raffathamires/cg1/blob/master/main.cpp)
 
 > **_Clique na imagem para assistir a um gamePlay do jogo_**
 

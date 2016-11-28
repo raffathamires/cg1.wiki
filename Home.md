@@ -15,6 +15,8 @@
 > - Controle do gato é feito pelas teclas direcionais (UP, DOWN, LEFT, RIGHT);
 > - Controle da câmera é feito pelas teclas numéricas (1, 2, 3, 4, 5, 6).
 
+[![](http://i.imgur.com/KaZXsIo.png?1)](https://youtu.be/WVsc1XDxJos)
+
 [Continue lendo...](https://github.com/raffathamires/cg1/wiki/Trabalho-2-Game-3D)
 
 -----------------------------------------------------------------------------

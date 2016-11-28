@@ -231,8 +231,10 @@
 >       pushTeapot();
 >   }
 >   //Testa colisão entre gato e as esferas, se houver então reinicia o jogo
->   if((catX >= esferaX - 5) && (catX <= esferaX + 5) & (catZ >= esferaZ - 5) && (catZ <= esferaZ + 5)) restart();
->   //Define a velocidade do gato (speed é tratado em milisegundos, logo quanto menor mais rápido chama moveCat)
+>   if((catX >= esferaX - 5) && (catX <= esferaX + 5) &
+>   (catZ >= esferaZ - 5) && (catZ <= esferaZ + 5)) restart();
+>   //Define a velocidade do gato (speed é tratado em milisegundos,
+>   //logo quanto menor mais rápido chama moveCat)
 >   glutTimerFunc(speed, moveCat, 0);
 > }</pre>
 >
